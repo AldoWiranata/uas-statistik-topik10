@@ -1,0 +1,3 @@
+Selisih,n,Mean,Median,SD,Min,Maks,Skewness,Kurtosis_berlebih,Jml_outlier_IQR,Mean_d_per_mean_CSV_%,Jml_Run_selisih_positif
+Read  (CSV_Read - Parquet_Read),30,6.2237,6.32,1.3519,1.94,8.12,-1.0106,1.9561,1,43.23,30
+Write (CSV_Write - Parquet_Write),30,197.1087,196.99,4.5759,186.91,207.73,0.4342,1.1954,6,80.21,30

@@ -1,0 +1,43 @@
+=== A. DATA UTAMA: hasil_benchmark.csv ===
+Bentuk (baris, kolom)  : (30, 6)
+Nama kolom             : ['Run', 'CSV_Read_ms', 'Parquet_Read_ms', 'JSON_Read_ms', 'CSV_Write_ms', 'Parquet_Write_ms']
+Kolom sesuai template  : True
+
+Tipe data tiap kolom:
+Run                   int64
+CSV_Read_ms         float64
+Parquet_Read_ms     float64
+JSON_Read_ms        float64
+CSV_Write_ms        float64
+Parquet_Write_ms    float64
+
+Jumlah sel kosong per kolom:
+Run                 0
+CSV_Read_ms         0
+Parquet_Read_ms     0
+JSON_Read_ms        0
+CSV_Write_ms        0
+Parquet_Write_ms    0
+
+Run berurutan 1..30    : True
+Ada Run ganda          : False
+Ada baris ganda penuh  : False
+Semua nilai waktu > 0  : True
+
+Rentang kasar (min dan max) tiap kolom, hanya untuk cek satuan masuk akal:
+     CSV_Read_ms  Parquet_Read_ms  JSON_Read_ms  CSV_Write_ms  Parquet_Write_ms
+min        12.84             6.79        244.06        239.07             46.15
+max        16.20            12.60        262.16        255.09             55.99
+
+=== B. DATA TAMBAHAN: hasil_benchmark_ekstra.csv ===
+Bentuk (baris, kolom)  : (30, 2)
+Nama kolom             : ['Run', 'JSON_Write_ms']
+Jumlah sel kosong      : 0
+Run sama dengan data utama: True
+Min dan max JSON_Write_ms : 121.27 dan 133.40
+
+=== C. UKURAN FILE: ukuran_file.csv ===
+ Format  Ukuran_MB
+    CSV       5.98
+   JSON      16.26
+Parquet       2.81

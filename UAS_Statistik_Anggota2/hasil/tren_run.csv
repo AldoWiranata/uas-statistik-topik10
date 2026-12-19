@@ -1,0 +1,7 @@
+Variabel,rho_Spearman,Mean_Run_1-15,Mean_Run_16-30,Perubahan_%
+CSV_Read_ms,-0.2804,14.5713,14.2193,-2.42
+Parquet_Read_ms,0.1155,8.06,8.2833,2.77
+JSON_Read_ms,-0.6133,255.3713,250.394,-1.95
+CSV_Write_ms,-0.2774,247.1787,244.2787,-1.17
+Parquet_Write_ms,-0.107,49.2007,48.0393,-2.36
+JSON_Write_ms,-0.235,124.1253,124.0247,-0.08

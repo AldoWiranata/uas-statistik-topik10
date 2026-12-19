@@ -1,0 +1,11 @@
+Variabel,Run,Nilai_ms,Batas_Bawah,Batas_Atas,Arah,Selisih_dari_batas_ms,Selisih_dari_median_ms
+CSV_Read_ms,27,16.2,13.01,15.77,atas,0.43,1.715
+CSV_Read_ms,29,12.84,13.01,15.77,bawah,0.17,-1.645
+Parquet_Read_ms,30,12.6,5.02,11.0,atas,1.6,4.615
+CSV_Write_ms,9,253.93,238.9888,251.3187,atas,2.6113,8.68
+CSV_Write_ms,10,255.09,238.9888,251.3187,atas,3.7713,9.84
+CSV_Write_ms,11,252.81,238.9888,251.3187,atas,1.4913,7.56
+Parquet_Write_ms,7,55.2,42.6738,53.8037,atas,1.3963,7.285
+Parquet_Write_ms,14,55.99,42.6738,53.8037,atas,2.1863,8.075
+JSON_Write_ms,4,131.06,120.125,127.085,atas,3.975,7.72
+JSON_Write_ms,29,133.4,120.125,127.085,atas,6.315,10.06

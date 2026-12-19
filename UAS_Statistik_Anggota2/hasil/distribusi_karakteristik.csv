@@ -1,0 +1,7 @@
+Variabel,Skewness,Kurtosis_berlebih,(Mean-Median)/SD,Bentuk
+CSV_Read_ms,0.0603,0.8091,-0.1296,hampir simetris
+Parquet_Read_ms,1.7759,4.8568,0.1542,miring jelas ke kanan
+JSON_Read_ms,-0.0018,0.1066,-0.0602,hampir simetris
+CSV_Write_ms,0.9918,1.4377,0.1335,agak miring ke kanan
+Parquet_Write_ms,1.6873,3.0563,0.2917,miring jelas ke kanan
+JSON_Write_ms,2.3907,6.533,0.2858,miring jelas ke kanan

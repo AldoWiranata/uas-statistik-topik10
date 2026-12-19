@@ -1,0 +1,40 @@
+DETEKSI OUTLIER - aturan Tukey IQR (faktor 1,5). Tidak ada data yang dihapus.
+
+A. Batas outlier per kolom
+Kolom                     Q1        Q3      IQR  Batas Bawah  Batas Atas  Jml Outlier
+CSV_Read_ms          14.0450   14.7350   0.6900      13.0100     15.7700            2
+Parquet_Read_ms       7.2625    8.7575   1.4950       5.0200     11.0000            1
+JSON_Read_ms        250.5900  255.6225   5.0325     243.0412    263.1712            0
+CSV_Write_ms        243.6125  246.6950   3.0825     238.9888    251.3187            3
+Parquet_Write_ms     46.8475   49.6300   2.7825      42.6738     53.8037            2
+JSON_Write_ms       122.7350  124.4750   1.7400     120.1250    127.0850            2
+
+B. Daftar outlier
+        Variabel  Run  Nilai_ms  Batas_Bawah  Batas_Atas  Arah  Selisih_dari_batas_ms  Selisih_dari_median_ms
+     CSV_Read_ms   27     16.20      13.0100     15.7700  atas                 0.4300                   1.715
+     CSV_Read_ms   29     12.84      13.0100     15.7700 bawah                 0.1700                  -1.645
+ Parquet_Read_ms   30     12.60       5.0200     11.0000  atas                 1.6000                   4.615
+    CSV_Write_ms    9    253.93     238.9888    251.3187  atas                 2.6113                   8.680
+    CSV_Write_ms   10    255.09     238.9888    251.3187  atas                 3.7713                   9.840
+    CSV_Write_ms   11    252.81     238.9888    251.3187  atas                 1.4913                   7.560
+Parquet_Write_ms    7     55.20      42.6738     53.8037  atas                 1.3963                   7.285
+Parquet_Write_ms   14     55.99      42.6738     53.8037  atas                 2.1863                   8.075
+   JSON_Write_ms    4    131.06     120.1250    127.0850  atas                 3.9750                   7.720
+   JSON_Write_ms   29    133.40     120.1250    127.0850  atas                 6.3150                  10.060
+
+Total titik ditandai outlier: 10 dari 180 data (5.6%)
+
+C. Apakah outlier terjadi pada Run yang sama (kolom berbeda)?
+ Run  Jumlah_kolom_outlier
+  29                     2
+
+D. Sensitivitas: ringkasan DENGAN dan TANPA outlier (data tetap utuh, hanya untuk perbandingan)
+        Variabel  n_semua  n_tanpa_outlier  Mean_semua  Mean_tanpa  Median_semua  Median_tanpa  SD_semua  SD_tanpa
+     CSV_Read_ms       30               28     14.3953     14.3864        14.485        14.485    0.6918    0.5511
+ Parquet_Read_ms       30               29      8.1717      8.0190         7.985         7.980    1.2103    0.8903
+    JSON_Read_ms       30               30    252.8827    252.8827       253.130       253.130    4.1074    4.1074
+    CSV_Write_ms       30               27    245.7287    244.8159       245.250       244.880    3.5842    2.3617
+Parquet_Write_ms       30               28     48.6200     48.1218        47.915        47.875    2.4171    1.5499
+   JSON_Write_ms       30               28    124.0750    123.4925       123.340       123.280    2.5714    1.3123
+
+E. Cek catatan Anggota 1: Parquet_Read_ms Run 30 = 12.6 ms, ditandai outlier: True
