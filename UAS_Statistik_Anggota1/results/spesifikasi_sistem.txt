@@ -1,0 +1,31 @@
+SPESIFIKASI LINGKUNGAN UJI - TOPIK 10
+Waktu pencatatan: 2026-12-06 12:46:38
+
+[PERANGKAT]
+Manufacturer : LENOVO
+Model        : 83LK
+[CPU]
+Name                      : 12th Gen Intel(R) Core(TM) i5-12450HX
+NumberOfCores             : 8
+NumberOfLogicalProcessors : 12
+MaxClockSpeed             : 2400
+[RAM (GB)]
+11.73
+
+[PENYIMPANAN]
+FriendlyName                    MediaType UkuranGB
+------------                    --------- --------
+WD PC SN5000S SDEPMSJ-512G-1101 SSD            477
+[SISTEM OPERASI]
+Caption     : Microsoft Windows 11 Home Single Language
+Version     : 10.0.26300
+BuildNumber : 26300
+[POWER PLAN AKTIF]
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+
+[SOFTWARE]
+Python   : 3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]
+Platform : Windows-11-10.0.26300-SP0
+pandas   : 3.1.2
+numpy    : 2.5.5
+pyarrow  : 26.0.1
