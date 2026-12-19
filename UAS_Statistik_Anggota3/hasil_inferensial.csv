@@ -1,0 +1,3 @@
+Analisis,n,mean_d_ms,median_d_ms,SD_d_ms,Shapiro_W,Shapiro_p,Levene_F,Levene_p,Wilcoxon_Wplus,Wilcoxon_p,t,df,t_kritis,t_p,CI95_bawah,CI95_atas,HL_ms,HL_CI_bawah,HL_CI_atas,Cohen_d_berpasangan,Rank_biserial,Penurunan_pct
+A. WAKTU BACA (UJI UTAMA),30,6.2237,6.32,1.3519,0.9297,0.0482,4.6046,0.0361,465.0,8.666533220995528e-07,25.2152,29,1.6991,1.414889622021838e-21,5.7189,6.7285,6.31,5.815,6.755,4.6036,1.0,43.23
+"B. WAKTU TULIS (ANALISIS TAMBAHAN, di luar hipotesis dosen)",30,197.1087,196.99,4.5759,0.9211,0.0286,1.9721,0.1656,465.0,9.313225746154785e-10,235.9333,29,1.6991,1.8058191984803445e-49,195.4,198.8173,197.025,195.55,198.065,43.0753,1.0,80.21
